@@ -2,6 +2,8 @@
 
 Unofficial, experimental Windows utility for editing selected Stealth Pro II audio resources. Not an official or endorsed Turtle Beach product.
 
+[Audio specifications (Japanese)](docs/VOICE-SPECIFICATIONS.ja.md) · [Specifications CSV](docs/VOICE-SPECIFICATIONS.csv)
+
 Features include 16 selectable sound resources, local WAV/MP3 fitting, preview, per-resource restoration, shared-sector preservation, readback verification, and interrupted-operation recovery records.
 
 **Writing can make the headset unusable. Recovery is not guaranteed.** USB announcement data programming, readback and restoration were tested on one supported configuration. Other announcements and user-supplied audio playback remain unverified. The microphone candidates are inferred from `mic-close`/`mic-open` filenames; their relationship to actual mute events is unconfirmed. The startup sound shares an erase sector with filesystem metadata.

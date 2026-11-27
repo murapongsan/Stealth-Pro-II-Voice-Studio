@@ -4,7 +4,7 @@
 
 Turtle Beach Stealth Pro IIの音声領域をバックアップし、対応する案内音を個別に置き換えます。メーカーによる公式製品・承認製品ではありません。
 
-[English](README.en.md) · [操作と制約](docs/USAGE.md) · [ビルド方法](BUILD.md)
+[English](README.en.md) · [操作と制約](docs/USAGE.md) · [音声仕様一覧](docs/VOICE-SPECIFICATIONS.ja.md) · [CSV一覧](docs/VOICE-SPECIFICATIONS.csv) · [ビルド方法](BUILD.md)
 
 ## 機能
 

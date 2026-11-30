@@ -1,0 +1,2 @@
+# Optional: only required for Stealth 700 Gen 3 custom audio conversion.
+lameenc==1.9.0

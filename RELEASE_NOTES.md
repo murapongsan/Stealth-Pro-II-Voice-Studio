@@ -1,11 +1,13 @@
-# Voice Studio v0.3.0 — experimental public preview
+# v0.5.0 — Unified headset updater / 統合版
 
-Windows x64. Unofficial; no affiliation or endorsement by Turtle Beach.
+Stealth Pro II + Stealth 700 Gen 3, nine UI languages, editable translation JSON, Japanese voice presets, custom conversion, backup and restore.
 
-- 16 selectable voice/sound resources, including unverified microphone mute candidates.
-- Local WAV/MP3 conversion, preview, selected-resource restore and readback checks.
-- First-run owner-created factory backup / import. **No manufacturer voice bank, firmware, vendor DLL or personal backup is included.**
+- Public portable ZIP: extract everything, run Start-Headset-Updater.cmd. Owner-created original backup required.
+- Source ZIP: Python 3.14 with Tk, Windows x64; see BUILD.md.
+- Optional 700 custom conversion encoder is not bundled; installation instructions are in BUILD.md. Included presets need no encoder.
+- UI languages do not change the spoken language. Included voices are Japanese.
+- No factory audio, firmware, personal backups or logs are distributed.
 
-**This can make a headset unusable. Recovery is not guaranteed.** Only the pinned configuration is supported. USB resource programming/readback/restoration were tested; other resources and imported-audio playback are unverified. Startup shares a metadata sector. Do not disconnect power during writing.
+**Experimental writes can cause audio loss or an unbootable device. Recovery is not guaranteed.** Only pinned hardware/FW is accepted. Additional 700 tone presets are format/capacity and simulated-transaction tested, not playback verified. See README.md / README.en.md for validation limits.
 
-Download the `Public-v0.3.0.zip`, extract it completely, launch `Start-Voice-Studio.cmd`, and follow first-run setup. Windows runtime is included; VLC is separately required for audio conversion. See README for notices and limits. Do not upload the older private 0.2.x packages.
+既存のPrivate版を公開しないでください。Public版は元音声を含まず、ご自身の機器から初回バックアップが必要です。700の案内11件／全39件を選べます。

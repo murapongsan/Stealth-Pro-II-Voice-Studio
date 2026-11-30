@@ -1,23 +1,15 @@
 # Third-party notices
 
-## Generated Mei speech
+## Generated speech
 
-The 14 generated speech clips use **HTS Voice "Mei"**, MMDAgent Project Team. Copyright (c) 2009–2013 Nagoya Institute of Technology, Department of Computer Science.
+HTS Voice Mei / MMDAgent Project Team. Copyright (c) 2009–2013 Nagoya Institute of Technology, Department of Computer Science. CC BY 3.0: https://creativecommons.org/licenses/by/3.0/ . License/credits are in each model's Voices or JapaneseVoices folder.
 
-Voice model license: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/ . See `App/Voices/LICENSE-Mei.txt`.
+Pro II includes 14 generated speech clips and two original synthesized microphone candidate beeps (GPL-3.0-only). Stealth 700 Gen 3 includes 39 generated speech clips. Changes: speed/pitch adjustment, silence trimming, peak limiting, resampling and MP3 encoding. No endorsement is implied. Synthesis engines and the voice model are not bundled.
 
-Generation used pyopenjtalk-plus / OpenJTalk / HTS Engine. Changes: speed 1.08, pitch +1.5 semitones, silence trimming and peak limiting; local MP3 encoding. No endorsement is implied. The speech-generation engines and voice model are not bundled.
+## Runtime and optional tools
 
-## Synthesized microphone beeps
-
-The two short microphone candidate beeps are synthesized waveforms created for this project, not extracted manufacturer sounds. They are provided under GPL-3.0-only with the project. No microphone-event mapping is claimed as verified.
-
-Their editable generation source is `App/synth_beeps.py`.
-
-## Optional local tools / runtime
-
-VLC is separately installed by the user and not redistributed here. Windows portable releases may include an unmodified Python runtime; its `Runtime/LICENSE.txt` contains Python and bundled-component notices. Source checkouts do not include this runtime.
+Portable releases include an unmodified Python runtime; see Runtime/LICENSE.txt for Python and bundled-component notices. VLC is separately installed and not redistributed. The optional lameenc 1.9.0 encoder is not included in public source/portable ZIPs; users may install it from PyPI under LGPL-3.0-or-later. Upstream: https://github.com/chrisstaite/lameenc and https://lame.sourceforge.io/ .
 
 ## Excluded material
 
-Manufacturer firmware images, vendor DLLs, factory audio banks, original extracted sounds, device backups, imported personal recordings, logs and local state are not part of the public distribution.
+Factory audio banks, original extracted sounds, firmware images, vendor DLLs, personal backups/recordings and runtime state are excluded. Device layout metadata and fixed validation hashes are included; they contain no factory audio payloads.

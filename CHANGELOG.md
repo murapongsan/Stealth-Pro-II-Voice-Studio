@@ -1,10 +1,12 @@
 # Changelog
 
-## 0.3.0 — public packaging
+## 0.5.0 — 2026-11-30
 
-- Removed manufacturer factory banks and layout dumps from distributions.
-- Added owner-created, read-only two-pass factory setup and original-backup import.
-- Preserved the 16-sound editor, local audio conversion and microphone-candidate acknowledgements.
-- Added source/release allowlists, local-data exclusions, notices and offline tests.
+- Unified Stealth Pro II and Stealth 700 Gen 3 under Unofficial Turtle Beach Headset Voice File Updater.
+- Nine UI languages with editable UTF-8 JSON catalogs, persisted language choice and English fallback.
+- 700 Gen 3: 39 Japanese presets, 11-announcement / 39-resource batch actions, original preset hashes preserved.
+- Pro II: 34 editable resources, 16 bundled presets, custom conversion for remaining entries.
+- Separate model subprocesses, backups, imports and recovery records; fixed transport guards retained.
+- Public source and portable build allowlists exclude personal state, factory audio and native encoder binaries.
 
-Previous 0.2.x packages were personal development builds containing an owner's backup and must not be uploaded as public release assets.
+New 700 tone playback remains unverified; experimental writing and inferred event mappings are documented in the READMEs.

@@ -1,21 +1,38 @@
-# Stealth Pro II Voice Studio
+# Unofficial Turtle Beach Headset Voice File Updater
 
-Unofficial, experimental Windows utility for editing selected Stealth Pro II audio resources. Not an official or endorsed Turtle Beach product.
+Version 0.5.0 expands Stealth Pro II Voice Studio into a unified experimental Windows editor for **Stealth Pro II and Stealth 700 Gen 3**. This is not an official or endorsed Turtle Beach product.
 
-[Audio specifications (Japanese)](docs/VOICE-SPECIFICATIONS.ja.md) · [Specifications CSV](docs/VOICE-SPECIFICATIONS.csv)
+[日本語](README.md) · [Translation guide](docs/TRANSLATING.md) · [Build / optional encoder](BUILD.md) · [Audio specifications](docs/VOICE-SPECIFICATIONS.csv)
 
-Features include 16 selectable sound resources, local WAV/MP3 fitting, preview, per-resource restoration, shared-sector preservation, readback verification, and interrupted-operation recovery records.
+## Features
 
-**Writing can make the headset unusable. Recovery is not guaranteed.** USB announcement data programming, readback and restoration were tested on one supported configuration. Other announcements and user-supplied audio playback remain unverified. The microphone candidates are inferred from `mic-close`/`mic-open` filenames; their relationship to actual mute events is unconfirmed. The startup sound shares an erase sector with filesystem metadata.
+- Stealth 700 Gen 3: 39 editable resources, all with Japanese voice presets; apply 11 announcements or all 39 sounds.
+- Stealth Pro II: 34 editable resources, 16 included presets; custom recordings for the remaining 18.
+- Nine UI languages: Japanese, English, Korean, Simplified and Traditional Chinese, German, French, Italian and Spanish. Edit the UTF-8 JSON files to improve translations.
+- Preview original/preset/custom audio, convert local recordings, write one resource, restore one/all, and recover an interrupted operation.
+- Conversion preserves the original sample rate, mono format and fixed resource capacity. Choose maximum seconds, stop on overflow, speed adjustment or end trimming.
+- Separate model processes, backups, imports and recovery records; light/dark UI.
 
-Only the pinned firmware code, partition layout and factory bank are supported. Unknown configurations are rejected. No executable firmware-code update feature is provided. Do not disconnect power or the transmitter during a write. Device commands are not automatically retried.
+**UI language does not change the headset's spoken language.** Included voices are Japanese. Custom recordings may use other languages.
 
-## Setup
+## Start
 
-Public downloads contain **no manufacturer firmware, original audio bank, or personal backup**. On first launch, read your own unmodified factory bank twice, or import your own previously saved original backup. If the headset is already modified and you have no original backup, initialization cannot proceed with this version.
+Extract the Public release ZIP and run `Start-Headset-Updater.cmd`. Python is included. Close Swarm II and the previous editor, select the model, connect one matching transmitter and power on the headset. Under Backup / restore, capture two matching original reads or import your own original backup before editing. Startup and conversion alone do not write to the headset.
 
-Close Swarm II before using device operations. Launch `Start-Voice-Studio.cmd` from a fully extracted release, or run `python App/voice_studio_v2.pyw` with Windows x64 and Python 3.14 including Tk. Audio import uses a separately installed VLC in its default Windows location. No Python packages are required.
+From source: Windows x64, Python 3.14 with Tk, then `python App/headset_updater.pyw`. Custom conversion requires separately installed VLC. **700 Gen 3 custom conversion also requires optional lameenc**; the public packages omit its binary. See BUILD.md. Bundled preset use does not require the encoder.
 
-Local-only user data is ignored by Git. Do not attach backups or firmware files to issues. Existing private development ZIPs are not suitable for publication; use `build_public.py`.
+## Limits
 
-Code: GPL-3.0-only. Generated Mei audio: see `THIRD_PARTY_NOTICES.md`. The app does not upload audio to a remote service.
+Only pinned hardware/firmware/audio layouts are accepted. 700 Gen 3 validation targets the PC transmitter PID 2262, firmware 6.163.1646. Pro II targets PID 229B with fixed code hashes. Other platform variants and firmware are unsupported.
+
+The existing 11 Japanese 700 announcements have been transferred and read back. The additional 28 presets pass format/capacity checks and simulated write/restore tests; their real-device playback remains unverified. Some beep-event mappings, including microphone mute candidates, remain unknown. Pro II USB-announcement write/readback/restore was verified; other playback is unverified.
+
+**Writing is experimental: audio loss or an unbootable headset is possible; recovery is not guaranteed.** Shared directory erase blocks require extra confirmation; directory bytes and unselected resources must remain identical. Write requests are not automatically retried. Do not disconnect power, USB or switch transmitters during an operation. This app does not modify firmware program code.
+
+## Privacy and distribution
+
+No factory audio, firmware, vendor DLLs, personal backups, recordings or logs are shipped. Original data must come from the owner's device. A modified device without its original backup cannot be initialized by this release. Do not upload Private packages or used application folders. `build_public.py` uses an explicit file allowlist.
+
+Legacy Pro II files/releases remain in repository history. The unified entry point is `App/headset_updater.pyw`.
+
+Code: GPL-3.0-only. Generated speech and third-party notices: THIRD_PARTY_NOTICES.md. All product names and trademarks belong to their owners.

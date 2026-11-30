@@ -1,0 +1,9 @@
+{
+  "pid": "2262",
+  "code": [
+    "639066e9bed4c84a27bb4e01ceebafc54d15eeced43f4150393e8e635403a98c",
+    "f65d39769a6fa3335a87523826b6ae29cda111f8525bc2d4d13232d8ae421e96"
+  ],
+  "empty_program_erase_verified": true,
+  "actual_audio_playback_verified": false
+}

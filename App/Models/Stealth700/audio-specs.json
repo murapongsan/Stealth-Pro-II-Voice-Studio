@@ -1,0 +1,1281 @@
+{
+  "model": "Stealth 700PC Gen 3",
+  "pid": "2262",
+  "fw": "6.163.1646",
+  "base": 4583424,
+  "length": 270336,
+  "original_sha256": "778140ade8ba776b11a25c80f689e67406de9919d85ded1cdca859701c51df2e",
+  "directory_end": 3112,
+  "code": [
+    [
+      77824,
+      839680,
+      "639066e9bed4c84a27bb4e01ceebafc54d15eeced43f4150393e8e635403a98c"
+    ],
+    [
+      1257472,
+      1544192,
+      "f65d39769a6fa3335a87523826b6ae29cda111f8525bc2d4d13232d8ae421e96"
+    ]
+  ],
+  "entries": [
+    {
+      "id": 171,
+      "name": "00-AscendingTriad.mp3",
+      "directory_offset": 16,
+      "offset": 3112,
+      "size": 3096,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "54af093522ad08971ba49fb11423066072f5dc1033be3b769e203c1cfa159659",
+      "key": "00ab",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          40,
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 12,
+        "duration_seconds": 0.864,
+        "id3_bytes": 0,
+        "audio_bytes": 3096,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 172,
+      "name": "00-AscendingTriad16k.mp3",
+      "directory_offset": 88,
+      "offset": 6208,
+      "size": 5760,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "d5c90dd8a101535289dcb39d8b4cc7bae9991ad5150eba5f43e7ff65d9827788",
+      "key": "00ac",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 20,
+        "duration_seconds": 0.72,
+        "id3_bytes": 0,
+        "audio_bytes": 5760,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 173,
+      "name": "01-descendingtriad16k.mp3",
+      "directory_offset": 160,
+      "offset": 11968,
+      "size": 5601,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "985262f5d33284fa772e802908f9daf6c20e0faf425dc9745428bc928d64b05b",
+      "key": "00ad",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 19,
+        "duration_seconds": 0.684,
+        "id3_bytes": 129,
+        "audio_bytes": 5472,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 174,
+      "name": "01-descendingtriad8k.mp3",
+      "directory_offset": 232,
+      "offset": 17572,
+      "size": 3805,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "67344814c5146a78868a643b6a8b9e4966f8d3ec22ed27ffb0a0fdfb6e9b4e06",
+      "key": "00ae",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 11,
+        "duration_seconds": 0.792,
+        "id3_bytes": 133,
+        "audio_bytes": 3672,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 175,
+      "name": "02-lowhigh16k.mp3",
+      "directory_offset": 304,
+      "offset": 21380,
+      "size": 4449,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "5a3dffe07ff99a3b51ad320be2d4a846bbdb1e0f8760d7a3b7e8679e6daee2b2",
+      "key": "00af",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 15,
+        "duration_seconds": 0.54,
+        "id3_bytes": 129,
+        "audio_bytes": 4320,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 176,
+      "name": "02-lowhigh8k.mp3",
+      "directory_offset": 376,
+      "offset": 25832,
+      "size": 2869,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "5fdd666f84ef11a6b1fab2c0db6ac141b1f542729178827d9254694ec91aa19a",
+      "key": "00b0",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 9,
+        "duration_seconds": 0.648,
+        "id3_bytes": 133,
+        "audio_bytes": 2736,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 177,
+      "name": "03-highlow16k.mp3",
+      "directory_offset": 448,
+      "offset": 28704,
+      "size": 4449,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "2473259b87ee2c678d860636d50227f8ad65cec0fec40778afff1734a2b4b9cd",
+      "key": "00b1",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 15,
+        "duration_seconds": 0.54,
+        "id3_bytes": 129,
+        "audio_bytes": 4320,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 178,
+      "name": "03-highlow8k.mp3",
+      "directory_offset": 520,
+      "offset": 33156,
+      "size": 2941,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "03a3b20cf0f6c81bea4f39f6d32515e2afa1f4073f836b295142f09e05cb2365",
+      "key": "00b2",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 9,
+        "duration_seconds": 0.648,
+        "id3_bytes": 133,
+        "audio_bytes": 2808,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 179,
+      "name": "04-singlemidtone16k.mp3",
+      "directory_offset": 592,
+      "offset": 36100,
+      "size": 3009,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "2d74c30e3c1f12fad71c8767c25da61fcdd15840ee9519f36263ce30856a0c85",
+      "key": "00b3",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 10,
+        "duration_seconds": 0.36,
+        "id3_bytes": 129,
+        "audio_bytes": 2880,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 180,
+      "name": "04-singlemidtone8k.mp3",
+      "directory_offset": 664,
+      "offset": 39112,
+      "size": 1933,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "c821ca4328bd71d2a3295dbd8715d8f40c923f52ca211588548c0271688d25b9",
+      "key": "00b4",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 7,
+        "duration_seconds": 0.504,
+        "id3_bytes": 133,
+        "audio_bytes": 1800,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 181,
+      "name": "05-doublemidtone16k.mp3",
+      "directory_offset": 736,
+      "offset": 41048,
+      "size": 4449,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "87bc79f5c149921593baaed210111e98c81e353bc90cd406cfd54f6a275beff7",
+      "key": "00b5",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 15,
+        "duration_seconds": 0.54,
+        "id3_bytes": 129,
+        "audio_bytes": 4320,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 182,
+      "name": "05-doublemidtone8k.mp3",
+      "directory_offset": 808,
+      "offset": 45500,
+      "size": 2869,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "58cd7087429926cd1a3b795b2902ebcd9f3c51223a35cdb36d79f1951f9f3eef",
+      "key": "00b6",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 9,
+        "duration_seconds": 0.648,
+        "id3_bytes": 133,
+        "audio_bytes": 2736,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 183,
+      "name": "06-triplemidtone16k.mp3",
+      "directory_offset": 880,
+      "offset": 48372,
+      "size": 5601,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "346fb0bb94533e2f01ad2f523735dc9266c141682055c2bcccf4fb61e4e2f22a",
+      "key": "00b7",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 19,
+        "duration_seconds": 0.684,
+        "id3_bytes": 129,
+        "audio_bytes": 5472,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 184,
+      "name": "06-triplemidtone8k.mp3",
+      "directory_offset": 952,
+      "offset": 53976,
+      "size": 3805,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "c5597bbac04f65b416d82a4f7fc516773471603416bce26b1c2fb7eadc3f5a5b",
+      "key": "00b8",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 11,
+        "duration_seconds": 0.792,
+        "id3_bytes": 133,
+        "audio_bytes": 3672,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 185,
+      "name": "07-quadmidtone16k.mp3",
+      "directory_offset": 1024,
+      "offset": 57784,
+      "size": 6753,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "43b93c04cf66e19229016f43b2b02e16a123b6d73c2a8406f12e66388721a96f",
+      "key": "00b9",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 23,
+        "duration_seconds": 0.828,
+        "id3_bytes": 129,
+        "audio_bytes": 6624,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 186,
+      "name": "07-quadmidtone8k.mp3",
+      "directory_offset": 1096,
+      "offset": 64540,
+      "size": 4597,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "d3622933cf7d2dc430155e714484f9b428cc84da2660d47fbc27c9a00c7c33a8",
+      "key": "00ba",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 13,
+        "duration_seconds": 0.936,
+        "id3_bytes": 133,
+        "audio_bytes": 4464,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 187,
+      "name": "08-doublelowtone16k.mp3",
+      "directory_offset": 1168,
+      "offset": 69140,
+      "size": 4449,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "fdd15e61d5b5a217690575f2eedc5e489cd4c38a08bef840eef6eec798946546",
+      "key": "00bb",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 15,
+        "duration_seconds": 0.54,
+        "id3_bytes": 129,
+        "audio_bytes": 4320,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 188,
+      "name": "08-doublelowtone8k.mp3",
+      "directory_offset": 1240,
+      "offset": 73592,
+      "size": 2797,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "0a04ce050f875abac3a43a9836277026e0412f6573684c3be5355b3c5eed33f9",
+      "key": "00bc",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          40,
+          48,
+          56
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 9,
+        "duration_seconds": 0.648,
+        "id3_bytes": 133,
+        "audio_bytes": 2664,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 189,
+      "name": "09-doublehightone16k.mp3",
+      "directory_offset": 1312,
+      "offset": 76392,
+      "size": 4320,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "04f0f55235ac391ea9ffa1b1065e07586b58d8b10665ae84c1055f9d6d62e6bc",
+      "key": "00bd",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 15,
+        "duration_seconds": 0.54,
+        "id3_bytes": 0,
+        "audio_bytes": 4320,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 190,
+      "name": "09-doublehightone8k.mp3",
+      "directory_offset": 1384,
+      "offset": 80712,
+      "size": 2808,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "31711372b79568a00f18c58db9878e157c4b4d6d1738c94f69674f9026453f1f",
+      "key": "00be",
+      "profile": {
+        "sample_rates": [
+          8000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          32,
+          48,
+          64
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 9,
+        "duration_seconds": 0.648,
+        "id3_bytes": 0,
+        "audio_bytes": 2808,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 191,
+      "name": "10-battery level low16k.mp3",
+      "directory_offset": 1456,
+      "offset": 83520,
+      "size": 10033,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "27709515e0cb1b9fb96f139d217e4991012a6dd509d96a9b3c0df9af41acc560",
+      "key": "00bf",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 57,
+        "duration_seconds": 2.052,
+        "id3_bytes": 133,
+        "audio_bytes": 9900,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 192,
+      "name": "11-batterylevelmedium16k.mp3",
+      "directory_offset": 1528,
+      "offset": 93556,
+      "size": 12409,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "b482e75da30541be9ffa33142137ece86445b51e9ffd5bb574f4c7d792bfb70c",
+      "key": "00c0",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80,
+          96,
+          112
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 63,
+        "duration_seconds": 2.268,
+        "id3_bytes": 133,
+        "audio_bytes": 12276,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 193,
+      "name": "12-battery level high16k.mp3",
+      "directory_offset": 1600,
+      "offset": 105968,
+      "size": 10825,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "940d4a285a345de206a86f43f6fc9a39bc04cd31392b059d4e6e25a1f9908ae9",
+      "key": "00c1",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 61,
+        "duration_seconds": 2.196,
+        "id3_bytes": 133,
+        "audio_bytes": 10692,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 194,
+      "name": "13-pairingBT16k.mp3",
+      "directory_offset": 1672,
+      "offset": 116796,
+      "size": 11149,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "7942e355cda885675022c1b2ca037e6d77083b6c7f07f06850f33dc6d7d9bdd1",
+      "key": "00c2",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 67,
+        "duration_seconds": 2.412,
+        "id3_bytes": 133,
+        "audio_bytes": 11016,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 195,
+      "name": "14-BTconnected16k.mp3",
+      "directory_offset": 1744,
+      "offset": 127948,
+      "size": 11113,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "d616249126503474ad01820cd38dace2239368ca645f00525c6af795b50ce9e3",
+      "key": "00c3",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 63,
+        "duration_seconds": 2.268,
+        "id3_bytes": 133,
+        "audio_bytes": 10980,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 196,
+      "name": "15-BTdisconnected16k.mp3",
+      "directory_offset": 1816,
+      "offset": 139064,
+      "size": 14029,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "b7be92d8f5ace9b63d38c0b1c91acfc7aa2beb93e557bb5293fb4502e4b1d094",
+      "key": "00c4",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 55,
+        "duration_seconds": 1.98,
+        "id3_bytes": 133,
+        "audio_bytes": 13896,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 197,
+      "name": "16-BTpairingfailed16k.mp3",
+      "directory_offset": 1888,
+      "offset": 153096,
+      "size": 12841,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "38a446c890e838fc839558435f400cb89d1f3ed73e662920c8461bd35f094197",
+      "key": "00c5",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 74,
+        "duration_seconds": 2.664,
+        "id3_bytes": 133,
+        "audio_bytes": 12708,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 198,
+      "name": "17-Bluetooth mode3.mp3",
+      "directory_offset": 1960,
+      "offset": 165940,
+      "size": 9457,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "fb41e83f683e13e14bdc5ccc98d94fcf19fa44d16ee27d1ed37db46e76c9fd6e",
+      "key": "00c6",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 47,
+        "duration_seconds": 1.692,
+        "id3_bytes": 133,
+        "audio_bytes": 9324,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 199,
+      "name": "18-Wireless mode3.mp3",
+      "directory_offset": 2032,
+      "offset": 175400,
+      "size": 9241,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "5ca0bbe3bfa470b1365405245c465e9abd4b0366a55a4df6682206c41e3497e1",
+      "key": "00c7",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          80,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 47,
+        "duration_seconds": 1.692,
+        "id3_bytes": 133,
+        "audio_bytes": 9108,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 200,
+      "name": "19-incoming call.mp3",
+      "directory_offset": 2104,
+      "offset": 184644,
+      "size": 8172,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010409",
+      "extra_metadata": "0xffffffff",
+      "sha256": "7ee1b018f6e1145b91e8146677c57da8540b4bbaefd0c2805a73f597a8a2105b",
+      "key": "00c8",
+      "profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          8,
+          16,
+          24,
+          32,
+          40,
+          48,
+          56,
+          64,
+          96
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 115,
+        "duration_seconds": 4.14,
+        "id3_bytes": 0,
+        "audio_bytes": 8172,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 201,
+      "name": "Doorbell.mp3",
+      "directory_offset": 2176,
+      "offset": 192816,
+      "size": 5517,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "7db44cc37e5a36c31e7cb4747b8de190ae7af9591143fd3e081c064a79df90bb",
+      "key": "00c9",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 57,
+        "duration_seconds": 1.368,
+        "id3_bytes": 45,
+        "audio_bytes": 5472,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 202,
+      "name": "Double.mp3",
+      "directory_offset": 2248,
+      "offset": 198336,
+      "size": 2003,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "fc0d1bb93f9b66ae9c270b7c04285d8ef2e9a155d734d0cdbab97ffd503cbbbc",
+      "key": "00ca",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 20,
+        "duration_seconds": 0.48,
+        "id3_bytes": 83,
+        "audio_bytes": 1920,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 203,
+      "name": "Failed.mp3",
+      "directory_offset": 2320,
+      "offset": 200340,
+      "size": 3216,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "536b8c013b3ad4a1b4ce78d1c4a307d1a589d1bcee31af2e9bd2f6ddd35a5d04",
+      "key": "00cb",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 33,
+        "duration_seconds": 0.792,
+        "id3_bytes": 48,
+        "audio_bytes": 3168,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 204,
+      "name": "mic-close-16kHz-16bit.mp3",
+      "directory_offset": 2392,
+      "offset": 203556,
+      "size": 3552,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "6b825a49aeb7c34263590542b78a9cc5f168911897f4e43425ae5e5f3d1acc21",
+      "key": "00cc",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 37,
+        "duration_seconds": 0.888,
+        "id3_bytes": 0,
+        "audio_bytes": 3552,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 205,
+      "name": "mic-open-16kHz-16bit.mp3",
+      "directory_offset": 2464,
+      "offset": 207108,
+      "size": 2112,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "ba5870e76a09b3c7ef8d4f7c14a6d44a3b04ce360f748cb5a8da549724c524f6",
+      "key": "00cd",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 22,
+        "duration_seconds": 0.528,
+        "id3_bytes": 0,
+        "audio_bytes": 2112,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 206,
+      "name": "not-connected-16k-16bit.mp3",
+      "directory_offset": 2536,
+      "offset": 209220,
+      "size": 8064,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "0fb27b4499954478cff8a7a0eadd080213342c33783f26cd654fa988d860f575",
+      "key": "00ce",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 84,
+        "duration_seconds": 2.016,
+        "id3_bytes": 0,
+        "audio_bytes": 8064,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 207,
+      "name": "Pressed.mp3",
+      "directory_offset": 2608,
+      "offset": 217284,
+      "size": 1427,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "c158b284201f875c70c8337b6ef749b90839df908dd4d9316d943f922e481846",
+      "key": "00cf",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 14,
+        "duration_seconds": 0.336,
+        "id3_bytes": 83,
+        "audio_bytes": 1344,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 208,
+      "name": "Successed.mp3",
+      "directory_offset": 2680,
+      "offset": 218712,
+      "size": 2387,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "cb182af6081f5c88178e4e65686eda5a40e6d63c3e17df31eef7590df8c84c18",
+      "key": "00d0",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 24,
+        "duration_seconds": 0.576,
+        "id3_bytes": 83,
+        "audio_bytes": 2304,
+        "trailing_bytes": 0
+      }
+    },
+    {
+      "id": 209,
+      "name": "Twc_Incoming_Call.mp3",
+      "directory_offset": 2752,
+      "offset": 221100,
+      "size": 2097,
+      "flags": 255,
+      "attributes": "0xffffff03",
+      "locale_metadata": "0xff010000",
+      "extra_metadata": "0xffffffff",
+      "sha256": "95bbbea863e45f39e026d349425aa2bf466c360536b66dda5013d5e965691791",
+      "key": "00d1",
+      "profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 20,
+        "duration_seconds": 0.48,
+        "id3_bytes": 177,
+        "audio_bytes": 1920,
+        "trailing_bytes": 0
+      }
+    }
+  ]
+}

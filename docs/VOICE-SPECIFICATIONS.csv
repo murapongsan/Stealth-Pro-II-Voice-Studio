@@ -1,35 +1,74 @@
-﻿id_hex,item_ja,key,original_filename,codec,sample_rate_hz,channels,original_bitrates_kbps,original_frame_count,original_duration_seconds,fixed_capacity_bytes,v0_3_0_status,import_capacity_estimate_seconds,bundled_text_ja,bundled_duration_seconds
-0x0052,電源オン,startup,00-AscendingTriad16k.mp3,MP3,16000,1,64,20,0.72,5760,対象,2.755,やっほー。,0.396
-0x0053,,,Doorbell.mp3,MP3,48000,1,32,53,1.272,5133,対象外,,,
-0x0054,,,Double.mp3,MP3,48000,1,32,16,0.384,1619,対象外,,,
-0x0056,マイクミュートON（候補）,mic-mute-on,mic-close-16kHz-16bit.mp3,MP3,16000,1,32,21,0.756,3024,対象（対応未確認の候補）,1.387,短い下降ビープ（候補：マイクを閉じる音）,0.756
-0x0057,マイクミュートOFF（候補）,mic-mute-off,mic-open-16kHz-16bit.mp3,MP3,16000,1,32,11,0.396,1584,対象（対応未確認の候補）,0.667,短い上昇ビープ（候補：マイクを開く音）,0.396
-0x0058,未接続,not-connected,not-connected-16k-16bit.mp3,MP3,16000,1,32,52,1.872,7488,対象,3.619,まだつながってないよ。,1.26
-0x005B,電源オフ,goodbye,01-descendingtriad16k.mp3,MP3,16000,1,64,19,0.684,5601,対象,2.675,またね。,0.504
-0x005C,,,02-lowhigh16k.mp3,MP3,16000,1,64,15,0.54,4449,対象外,,,
-0x005D,,,03-highlow16k.mp3,MP3,16000,1,64,15,0.54,4449,対象外,,,
-0x005E,,,04-singlemidtone16k.mp3,MP3,16000,1,64,10,0.36,3009,対象外,,,
-0x005F,,,05-doublemidtone16k.mp3,MP3,16000,1,64,15,0.54,4449,対象外,,,
-0x0060,,,06-triplemidtone16k.mp3,MP3,16000,1,64,19,0.684,5601,対象外,,,
-0x0061,,,07-quadmidtone16k.mp3,MP3,16000,1,64,23,0.828,6753,対象外,,,
-0x0062,,,08-doublelowtone16k.mp3,MP3,16000,1,64,15,0.54,4449,対象外,,,
-0x0063,,,09-doublehightone16k.mp3,MP3,16000,1,64,15,0.54,4320,対象外,,,
-0x0064,バッテリー低下,battery-low,10-battery level low16k.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;96,57,2.052,10033,対象,4.891,バッテリーが少ないよ。充電してね。,2.448
-0x0065,,,11-batterylevelmedium16k.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;80;96;112,63,2.268,12409,対象外,,,
-0x0066,,,12-battery level high16k.mp3,MP3,16000,1,8;24;32;40;48;56;64;80,61,2.196,10825,対象外,,,
-0x0067,Bluetoothペアリング,bluetooth-pairing,13-pairingBT16k.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;80,67,2.412,11149,対象,5.449,ペアリングするよ。,0.9
-0x0068,Bluetooth接続,bluetooth-connected,14-BTconnected16k.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;80,63,2.268,11113,対象,5.431,つながったよ。,0.828
-0x0069,Bluetooth切断,bluetooth-disconnected,15-BTdisconnected16k.mp3,MP3,16000,1,8;32;40;48;56;64;80;96,55,1.98,14029,対象,6.889,接続が切れちゃった。,1.404
-0x006A,,,16-BTpairingfailed16k.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;80;96,74,2.664,12841,対象外,,,
-0x006B,,,17-Bluetooth mode3.mp3,MP3,16000,1,24;32;40;48;56;64;80;96,47,1.692,9457,対象外,,,
-0x006C,,,18-Wireless mode3.mp3,MP3,16000,1,24;32;40;48;56;64;80;96,47,1.692,9241,対象外,,,
-0x006D,Xbox,xbox,19-Xbox_16k.mp3,MP3,48000,1,32;48;56;64;80;96;112;128;160;192,65,1.56,12613,対象,3.031,エックスボックスだよ。,1.032
-0x006E,PlayStation,playstation,20-Playstation_16k.mp3,MP3,48000,1,32;40;48;56;64;80;96;112;128;192,65,1.56,13141,対象,3.163,プレステだよ。,0.624
-0x006F,,,Twc_Incoming_Call.mp3,MP3,48000,1,32,16,0.384,1713,対象外,,,
-0x0070,USB接続,usb,21-USB_16k.mp3,MP3,48000,1,32;40;48;56;64;80;96;112;128;192,65,1.56,12325,対象,2.959,USBにつながったよ。,1.536
-0x0071,接続先1,one,22-one_16k.mp3,MP3,48000,1,32;40;48;56;64;80;96;112;128;160,48,1.152,8869,対象,2.095,いちばんだよ。,0.792
-0x0072,接続先2,two,23-two_16k.mp3,MP3,48000,1,32;40;48;56;64;80;96;128;160,48,1.152,8317,対象,1.957,にばんだよ。,0.576
-0x0073,接続先3,three,24-three_16k.mp3,MP3,48000,1,32;40;48;56;64;80;112;128;160,48,1.152,8533,対象,2.011,さんばんだよ。,0.792
-0x0074,接続先4,four,25-four_16k.mp3,MP3,48000,1,32;40;48;56;64;80;112;128;192,48,1.152,9085,対象,2.149,よんばんだよ。,0.624
-0x0075,,,26-incoming call.mp3,MP3,16000,1,8;16;24;32;40;48;56;64;96,115,4.14,8172,対象外,,,
-0x0077,,,27-quintuplemidtone16k.mp3,MP3,16000,1,16;24;32;40;56;64;80;96,26,0.936,6357,対象外,,,
+﻿model,key,label_ja,filename,sample_rate_hz,capacity_bytes,japanese_preset,spoken_text_ja,mapping_notes_ja
+ProII,startup,電源オン,00-AscendingTriad16k.mp3,16000,5760,True,やっほー。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,goodbye,電源オフ,01-descendingtriad16k.mp3,16000,5601,True,またね。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,not-connected,未接続,not-connected-16k-16bit.mp3,16000,7488,True,まだつながってないよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,battery-low,バッテリー低下,10-battery level low16k.mp3,16000,10033,True,バッテリーが少ないよ。充電してね。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,bluetooth-pairing,Bluetoothペアリング,13-pairingBT16k.mp3,16000,11149,True,ペアリングするよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,bluetooth-connected,Bluetooth接続,14-BTconnected16k.mp3,16000,11113,True,つながったよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,bluetooth-disconnected,Bluetooth切断,15-BTdisconnected16k.mp3,16000,14029,True,接続が切れちゃった。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,xbox,Xbox,19-Xbox_16k.mp3,48000,12613,True,エックスボックスだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,playstation,PlayStation,20-Playstation_16k.mp3,48000,13141,True,プレステだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,usb,USB接続,21-USB_16k.mp3,48000,12325,True,USBにつながったよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,one,接続先1,22-one_16k.mp3,48000,8869,True,いちばんだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,two,接続先2,23-two_16k.mp3,48000,8317,True,にばんだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,three,接続先3,24-three_16k.mp3,48000,8533,True,さんばんだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,four,接続先4,25-four_16k.mp3,48000,9085,True,よんばんだよ。,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,mic-mute-on,マイクミュートON（候補）,mic-close-16kHz-16bit.mp3,16000,3024,True,短い下降ビープ（候補：マイクを閉じる音）,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,mic-mute-off,マイクミュートOFF（候補）,mic-open-16kHz-16bit.mp3,16000,1584,True,短い上昇ビープ（候補：マイクを開く音）,ファイル名から推定した用途です。実際の操作との対応は音声ごとに確認してください。
+ProII,doorbell,呼び鈴の効果音,Doorbell.mp3,48000,5133,False,付属音声なし。WAV／MP3を選んで変換できます。,Doorbell。操作との対応は未特定です。
+ProII,double,2回の効果音,Double.mp3,48000,1619,False,付属音声なし。WAV／MP3を選んで変換できます。,Double。操作との対応は未特定です。
+ProII,low-high,低音→高音,02-lowhigh16k.mp3,16000,4449,False,付属音声なし。WAV／MP3を選んで変換できます。,低音から高音への通知音。操作との対応は未特定です。
+ProII,high-low,高音→低音,03-highlow16k.mp3,16000,4449,False,付属音声なし。WAV／MP3を選んで変換できます。,高音から低音への通知音。操作との対応は未特定です。
+ProII,mid-one,中音1回,04-singlemidtone16k.mp3,16000,3009,False,付属音声なし。WAV／MP3を選んで変換できます。,中程度の高さの通知音1回。操作との対応は未特定です。
+ProII,mid-two,中音2回,05-doublemidtone16k.mp3,16000,4449,False,付属音声なし。WAV／MP3を選んで変換できます。,中程度の高さの通知音2回。操作との対応は未特定です。
+ProII,mid-three,中音3回,06-triplemidtone16k.mp3,16000,5601,False,付属音声なし。WAV／MP3を選んで変換できます。,中程度の高さの通知音3回。操作との対応は未特定です。
+ProII,mid-four,中音4回,07-quadmidtone16k.mp3,16000,6753,False,付属音声なし。WAV／MP3を選んで変換できます。,中程度の高さの通知音4回。操作との対応は未特定です。
+ProII,low-two,低音2回,08-doublelowtone16k.mp3,16000,4449,False,付属音声なし。WAV／MP3を選んで変換できます。,低い通知音2回。操作との対応は未特定です。
+ProII,high-two,高音2回,09-doublehightone16k.mp3,16000,4320,False,付属音声なし。WAV／MP3を選んで変換できます。,高い通知音2回。操作との対応は未特定です。
+ProII,battery-medium,バッテリー残量：中くらい,11-batterylevelmedium16k.mp3,16000,12409,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、バッテリー残量が中程度の案内と推定。
+ProII,battery-high,バッテリー残量：多い,12-battery level high16k.mp3,16000,10825,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、バッテリー残量が多い案内と推定。
+ProII,bluetooth-pairing-failed,Bluetoothペアリング失敗,16-BTpairingfailed16k.mp3,16000,12841,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、Bluetoothペアリング失敗時の案内と推定。
+ProII,bluetooth-mode,Bluetoothモード,17-Bluetooth mode3.mp3,16000,9457,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、Bluetoothモード切替の案内と推定。
+ProII,wireless-mode,ワイヤレスモード,18-Wireless mode3.mp3,16000,9241,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、ワイヤレスモード切替の案内と推定。ドングル間の切替との対応は未確認です。
+ProII,twc-incoming-call,着信の効果音（TWC）,Twc_Incoming_Call.mp3,48000,1713,False,付属音声なし。WAV／MP3を選んで変換できます。,Twc_Incoming_Call。着信用の候補。通常の着信案内との使い分けは未確認です。
+ProII,incoming-call,着信の案内,26-incoming call.mp3,16000,8172,False,付属音声なし。WAV／MP3を選んで変換できます。,元ファイル名から、着信用の案内と推定。効果音との使い分けは未確認です。
+ProII,mid-five,中音5回,27-quintuplemidtone16k.mp3,16000,6357,False,付属音声なし。WAV／MP3を選んで変換できます。,中程度の高さの通知音5回。操作との対応は未特定です。
+Stealth700,00ab,電源オン音（8 kHz）,00-AscendingTriad.mp3,8000,3096,True,やっほー。,上昇する3音。電源オン用の候補。 確認状況：推定
+Stealth700,00ac,電源オン音（16 kHz）,00-AscendingTriad16k.mp3,16000,5760,True,やっほー。,上昇する3音。電源オン用の候補。 確認状況：推定
+Stealth700,00ad,電源オフ音（16 kHz）,01-descendingtriad16k.mp3,16000,5601,True,またね。,下降する3音。電源オフ用の候補。 確認状況：推定
+Stealth700,00ae,電源オフ音（8 kHz）,01-descendingtriad8k.mp3,8000,3805,True,またね。,下降する3音。電源オフ用の候補。 確認状況：推定
+Stealth700,00af,低音→高音（16 kHz）,02-lowhigh16k.mp3,16000,4449,True,ぴこん。,状態変更を知らせる効果音。どの操作で鳴るかは未特定。 確認状況：操作未特定
+Stealth700,00b0,低音→高音（8 kHz）,02-lowhigh8k.mp3,8000,2869,True,ぴこん。,状態変更を知らせる効果音。どの操作で鳴るかは未特定。 確認状況：操作未特定
+Stealth700,00b1,高音→低音（16 kHz）,03-highlow16k.mp3,16000,4449,True,ぽこん。,状態変更を知らせる効果音。どの操作で鳴るかは未特定。 確認状況：操作未特定
+Stealth700,00b2,高音→低音（8 kHz）,03-highlow8k.mp3,8000,2941,True,ぽこん。,状態変更を知らせる効果音。どの操作で鳴るかは未特定。 確認状況：操作未特定
+Stealth700,00b3,中音1回（16 kHz）,04-singlemidtone16k.mp3,16000,3009,True,いち。,中程度の高さの通知音1回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b4,中音1回（8 kHz）,04-singlemidtone8k.mp3,8000,1933,True,いち。,中程度の高さの通知音1回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b5,中音2回（16 kHz）,05-doublemidtone16k.mp3,16000,4449,True,に。,中程度の高さの通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b6,中音2回（8 kHz）,05-doublemidtone8k.mp3,8000,2869,True,に。,中程度の高さの通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b7,中音3回（16 kHz）,06-triplemidtone16k.mp3,16000,5601,True,さん。,中程度の高さの通知音3回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b8,中音3回（8 kHz）,06-triplemidtone8k.mp3,8000,3805,True,さん。,中程度の高さの通知音3回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00b9,中音4回（16 kHz）,07-quadmidtone16k.mp3,16000,6753,True,よん。,中程度の高さの通知音4回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00ba,中音4回（8 kHz）,07-quadmidtone8k.mp3,8000,4597,True,よん。,中程度の高さの通知音4回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00bb,低音2回（16 kHz）,08-doublelowtone16k.mp3,16000,4449,True,ぽぽん。,低い通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00bc,低音2回（8 kHz）,08-doublelowtone8k.mp3,8000,2797,True,ぽぽん。,低い通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00bd,高音2回（16 kHz）,09-doublehightone16k.mp3,16000,4320,True,ぴぴん。,高い通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00be,高音2回（8 kHz）,09-doublehightone8k.mp3,8000,2808,True,ぴぴん。,高い通知音2回。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00bf,バッテリー残量：少ない,10-battery level low16k.mp3,16000,10033,True,バッテリー少ないよ。充電してね。,バッテリー残量が少ないことを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c0,バッテリー残量：中くらい,11-batterylevelmedium16k.mp3,16000,12409,True,バッテリーは、まだあるよ。,バッテリー残量が中程度であることを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c1,バッテリー残量：多い,12-battery level high16k.mp3,16000,10825,True,バッテリー、たっぷりだよ。,バッテリー残量が多いことを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c2,Bluetoothペアリング,13-pairingBT16k.mp3,16000,11149,True,ペアリングするよ。,Bluetoothの接続相手を探すときの案内。 確認状況：ファイル名から推定
+Stealth700,00c3,Bluetooth接続,14-BTconnected16k.mp3,16000,11113,True,ブルートゥースにつながったよ。,Bluetooth接続成立の案内。データの差し替え・復元を確認済み。イベントでの再生は未確認。 確認状況：転送・復元確認済み／操作は推定
+Stealth700,00c4,Bluetooth切断,15-BTdisconnected16k.mp3,16000,14029,True,ブルートゥース、切れちゃった。,Bluetoothの接続が切れたことを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c5,Bluetoothペアリング失敗,16-BTpairingfailed16k.mp3,16000,12841,True,つながらなかったよ。,Bluetoothのペアリングに失敗したときの案内。 確認状況：ファイル名から推定
+Stealth700,00c6,Bluetoothモード,17-Bluetooth mode3.mp3,16000,9457,True,ブルートゥースだよ。,Bluetoothモードへの切り替えを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c7,ワイヤレスモード,18-Wireless mode3.mp3,16000,9241,True,ワイヤレスだよ。,ワイヤレスモードへの切り替えを知らせる案内。 確認状況：ファイル名から推定
+Stealth700,00c8,着信案内,19-incoming call.mp3,16000,8172,True,電話だよ。,電話の着信を知らせる音声の候補。着信効果音との使い分けは未確認。 確認状況：ファイル名から推定
+Stealth700,00c9,呼び鈴の効果音,Doorbell.mp3,48000,5517,True,ぴんぽん。,Doorbell。呼び鈴に相当する効果音。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00ca,2回の効果音,Double.mp3,48000,2003,True,ぴぴっ。,Double。2回の通知音。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00cb,失敗の効果音,Failed.mp3,48000,3216,True,だめ。,Failed。失敗通知用と考えられる効果音。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00cc,マイクミュートON（候補）,mic-close-16kHz-16bit.mp3,48000,3552,True,ミュート。,mic-close。マイクを閉じる操作に対応すると考えられる音。 確認状況：操作未確認
+Stealth700,00cd,マイクミュートOFF（候補）,mic-open-16kHz-16bit.mp3,48000,2112,True,オン。,mic-open。マイクを開く操作の候補。「オン」はマイクが使用可能な状態を表します。 確認状況：操作未確認
+Stealth700,00ce,未接続の案内,not-connected-16k-16bit.mp3,48000,8064,True,まだつながってないよ。,接続されていないことを知らせる案内。対象の接続方式は未確認。 確認状況：ファイル名から推定
+Stealth700,00cf,ボタンを押した効果音,Pressed.mp3,48000,1427,True,はい。,Pressed。押下通知用と考えられる効果音。対象のボタンは未特定。 確認状況：操作未特定
+Stealth700,00d0,成功の効果音,Successed.mp3,48000,2387,True,できた。,Successed。成功通知用と考えられる効果音。操作との対応は未特定。 確認状況：操作未特定
+Stealth700,00d1,着信の効果音（TWC）,Twc_Incoming_Call.mp3,48000,2097,True,でんわ。,Twc_Incoming_Call。着信用の別効果音。着信案内との使い分けは未確認。 確認状況：ファイル名から推定

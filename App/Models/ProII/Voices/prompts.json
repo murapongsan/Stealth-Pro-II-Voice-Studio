@@ -1,0 +1,762 @@
+{
+  "voice": "HTS Voice Mei",
+  "style": "speed 1.08, pitch +1.5 semitones; peak limited",
+  "device_writes": 0,
+  "hardware_playback_verified": false,
+  "clips": [
+    {
+      "id": 82,
+      "key": "startup",
+      "text": "やっほー。",
+      "sample_rate": 16000,
+      "original_file": "00-AscendingTriad16k.mp3",
+      "original_capacity": 5760,
+      "wav_duration_seconds": 0.501,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 1584,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 11,
+        "duration_seconds": 0.396,
+        "id3_bytes": 0,
+        "audio_bytes": 1584,
+        "trailing_bytes": 0
+      },
+      "sha256": "7ff53ea5607871139cdd7cfeebf7209f4c14b0065033552e090776ee60fc2726",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": true
+    },
+    {
+      "id": 91,
+      "key": "goodbye",
+      "text": "またね。",
+      "sample_rate": 16000,
+      "original_file": "01-descendingtriad16k.mp3",
+      "original_capacity": 5601,
+      "wav_duration_seconds": 0.484,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 2016,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 14,
+        "duration_seconds": 0.504,
+        "id3_bytes": 0,
+        "audio_bytes": 2016,
+        "trailing_bytes": 0
+      },
+      "sha256": "12e6ba2bce5162975445077df5149720fd7e5951f8efaaca5f23b67f54e292a3",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 88,
+      "key": "not-connected",
+      "text": "まだつながってないよ。",
+      "sample_rate": 16000,
+      "original_file": "not-connected-16k-16bit.mp3",
+      "original_capacity": 7488,
+      "wav_duration_seconds": 1.235,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 5040,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 35,
+        "duration_seconds": 1.26,
+        "id3_bytes": 0,
+        "audio_bytes": 5040,
+        "trailing_bytes": 0
+      },
+      "sha256": "9bb81eac569958b1aaebd2b90b4dc32b714fee6eacaada0fb3986e6fb8805578",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 100,
+      "key": "battery-low",
+      "text": "バッテリーが少ないよ。充電してね。",
+      "sample_rate": 16000,
+      "original_file": "10-battery level low16k.mp3",
+      "original_capacity": 10033,
+      "wav_duration_seconds": 2.417,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 9792,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 68,
+        "duration_seconds": 2.448,
+        "id3_bytes": 0,
+        "audio_bytes": 9792,
+        "trailing_bytes": 0
+      },
+      "sha256": "ce0811ed4557b85ce7fa02253c7bc7af4a4b4002d0df897f3120ed497ba19359",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 103,
+      "key": "bluetooth-pairing",
+      "text": "ペアリングするよ。",
+      "sample_rate": 16000,
+      "original_file": "13-pairingBT16k.mp3",
+      "original_capacity": 11149,
+      "wav_duration_seconds": 0.896,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 3600,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 25,
+        "duration_seconds": 0.9,
+        "id3_bytes": 0,
+        "audio_bytes": 3600,
+        "trailing_bytes": 0
+      },
+      "sha256": "ce9906158805d6cae6bf0cb14bb4463b06f0b3cd76db0ddaf93f4da394cae12e",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 104,
+      "key": "bluetooth-connected",
+      "text": "つながったよ。",
+      "sample_rate": 16000,
+      "original_file": "14-BTconnected16k.mp3",
+      "original_capacity": 11113,
+      "wav_duration_seconds": 0.766,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 3312,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 23,
+        "duration_seconds": 0.828,
+        "id3_bytes": 0,
+        "audio_bytes": 3312,
+        "trailing_bytes": 0
+      },
+      "sha256": "3e603ba72cd86b73e9b9cefcb6cc130678cad3c30369beef12f350c69870bc20",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 105,
+      "key": "bluetooth-disconnected",
+      "text": "接続が切れちゃった。",
+      "sample_rate": 16000,
+      "original_file": "15-BTdisconnected16k.mp3",
+      "original_capacity": 14029,
+      "wav_duration_seconds": 1.398,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 5616,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 39,
+        "duration_seconds": 1.404,
+        "id3_bytes": 0,
+        "audio_bytes": 5616,
+        "trailing_bytes": 0
+      },
+      "sha256": "f2c4f3d4a4f07f0e4377529069fa617f91939e8a3d88d95f002139e6c64a13ab",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 109,
+      "key": "xbox",
+      "text": "エックスボックスだよ。",
+      "sample_rate": 48000,
+      "original_file": "19-Xbox_16k.mp3",
+      "original_capacity": 12613,
+      "wav_duration_seconds": 1.155,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 6192,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 43,
+        "duration_seconds": 1.032,
+        "id3_bytes": 0,
+        "audio_bytes": 6192,
+        "trailing_bytes": 0
+      },
+      "sha256": "f8be8d251137e0c609bdcb8aae4de217f4bc9d529bea864c896e2f14be27d7c8",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 110,
+      "key": "playstation",
+      "text": "プレステだよ。",
+      "sample_rate": 48000,
+      "original_file": "20-Playstation_16k.mp3",
+      "original_capacity": 13141,
+      "wav_duration_seconds": 0.717,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 3744,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 26,
+        "duration_seconds": 0.624,
+        "id3_bytes": 0,
+        "audio_bytes": 3744,
+        "trailing_bytes": 0
+      },
+      "sha256": "f232053d62cbb5f162e3e793927581dc23aa5cf271b3d75120db5c11f05a7adf",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 112,
+      "key": "usb",
+      "text": "USBにつながったよ。",
+      "sample_rate": 48000,
+      "original_file": "21-USB_16k.mp3",
+      "original_capacity": 12325,
+      "wav_duration_seconds": 1.511,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 9216,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 64,
+        "duration_seconds": 1.536,
+        "id3_bytes": 0,
+        "audio_bytes": 9216,
+        "trailing_bytes": 0
+      },
+      "sha256": "928b71c72497015ce23c7809366ae36e072e025a79ffa59c56480dbff422bed7",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 113,
+      "key": "one",
+      "text": "いちばんだよ。",
+      "sample_rate": 48000,
+      "original_file": "22-one_16k.mp3",
+      "original_capacity": 8869,
+      "wav_duration_seconds": 0.759,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 4752,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 33,
+        "duration_seconds": 0.792,
+        "id3_bytes": 0,
+        "audio_bytes": 4752,
+        "trailing_bytes": 0
+      },
+      "sha256": "a077d734d1d8a159157cb15201ba1c15a4755834198e524050f9459c4743e803",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 114,
+      "key": "two",
+      "text": "にばんだよ。",
+      "sample_rate": 48000,
+      "original_file": "23-two_16k.mp3",
+      "original_capacity": 8317,
+      "wav_duration_seconds": 0.66,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 3456,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 24,
+        "duration_seconds": 0.576,
+        "id3_bytes": 0,
+        "audio_bytes": 3456,
+        "trailing_bytes": 0
+      },
+      "sha256": "9544a02effd58962f248ef59dee63971b5c4290c6106028957aac82dd3404a23",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 115,
+      "key": "three",
+      "text": "さんばんだよ。",
+      "sample_rate": 48000,
+      "original_file": "24-three_16k.mp3",
+      "original_capacity": 8533,
+      "wav_duration_seconds": 0.79,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 4752,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 33,
+        "duration_seconds": 0.792,
+        "id3_bytes": 0,
+        "audio_bytes": 4752,
+        "trailing_bytes": 0
+      },
+      "sha256": "167123a8a29ae89726a7ef816fc4abe3982e3a5266f1b6f5fe75ae3796118a5b",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 116,
+      "key": "four",
+      "text": "よんばんだよ。",
+      "sample_rate": 48000,
+      "original_file": "25-four_16k.mp3",
+      "original_capacity": 9085,
+      "wav_duration_seconds": 0.74,
+      "wav_peak": 17000,
+      "voice": "HTS Voice Mei / MMDAgent Project Team",
+      "style": "speed 1.08, pitch +1.5 semitones; peak limited; local synthesis",
+      "mp3_bytes": 3744,
+      "mp3_profile": {
+        "sample_rates": [
+          48000
+        ],
+        "bitrates_kbps": [
+          48
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 26,
+        "duration_seconds": 0.624,
+        "id3_bytes": 0,
+        "audio_bytes": 3744,
+        "trailing_bytes": 0
+      },
+      "sha256": "77acf237ce8151ee72e455f22a6acacc5c80100b9aa050ccb47899b103c932b4",
+      "offline_replacement_validated": true,
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 86,
+      "key": "mic-mute-on",
+      "text": "短い下降ビープ（候補：マイクを閉じる音）",
+      "sample_rate": 16000,
+      "original_file": "mic-close-16kHz-16bit.mp3",
+      "original_capacity": 3024,
+      "sha256": "05e9795178104b88fd29e8cbe746d4b6540b83b0cc6857cf2e9fc154338c492e",
+      "mapping_verified": false,
+      "sample_generated_locally": true,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 21,
+        "duration_seconds": 0.756,
+        "id3_bytes": 0,
+        "audio_bytes": 3024,
+        "trailing_bytes": 0
+      },
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 87,
+      "key": "mic-mute-off",
+      "text": "短い上昇ビープ（候補：マイクを開く音）",
+      "sample_rate": 16000,
+      "original_file": "mic-open-16kHz-16bit.mp3",
+      "original_capacity": 1584,
+      "sha256": "e7e9e07cc3a1b04210383e7e6fcfdfc4ae3c0d6e9777d612bffdb7e7c7a16850",
+      "mapping_verified": false,
+      "sample_generated_locally": true,
+      "mp3_profile": {
+        "sample_rates": [
+          16000
+        ],
+        "bitrates_kbps": [
+          32
+        ],
+        "channels": [
+          1
+        ],
+        "frame_count": 11,
+        "duration_seconds": 0.396,
+        "id3_bytes": 0,
+        "audio_bytes": 1584,
+        "trailing_bytes": 0
+      },
+      "builtin_available": true,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 83,
+      "key": "doorbell",
+      "label": "呼び鈴の効果音",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "Doorbell。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 48000,
+      "original_file": "Doorbell.mp3",
+      "original_capacity": 5133,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 84,
+      "key": "double",
+      "label": "2回の効果音",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "Double。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 48000,
+      "original_file": "Double.mp3",
+      "original_capacity": 1619,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 92,
+      "key": "low-high",
+      "label": "低音→高音",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "低音から高音への通知音。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "02-lowhigh16k.mp3",
+      "original_capacity": 4449,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 93,
+      "key": "high-low",
+      "label": "高音→低音",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "高音から低音への通知音。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "03-highlow16k.mp3",
+      "original_capacity": 4449,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 94,
+      "key": "mid-one",
+      "label": "中音1回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "中程度の高さの通知音1回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "04-singlemidtone16k.mp3",
+      "original_capacity": 3009,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 95,
+      "key": "mid-two",
+      "label": "中音2回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "中程度の高さの通知音2回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "05-doublemidtone16k.mp3",
+      "original_capacity": 4449,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 96,
+      "key": "mid-three",
+      "label": "中音3回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "中程度の高さの通知音3回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "06-triplemidtone16k.mp3",
+      "original_capacity": 5601,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 97,
+      "key": "mid-four",
+      "label": "中音4回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "中程度の高さの通知音4回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "07-quadmidtone16k.mp3",
+      "original_capacity": 6753,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 98,
+      "key": "low-two",
+      "label": "低音2回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "低い通知音2回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "08-doublelowtone16k.mp3",
+      "original_capacity": 4449,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 99,
+      "key": "high-two",
+      "label": "高音2回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "高い通知音2回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "09-doublehightone16k.mp3",
+      "original_capacity": 4320,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 101,
+      "key": "battery-medium",
+      "label": "バッテリー残量：中くらい",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、バッテリー残量が中程度の案内と推定。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "11-batterylevelmedium16k.mp3",
+      "original_capacity": 12409,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 102,
+      "key": "battery-high",
+      "label": "バッテリー残量：多い",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、バッテリー残量が多い案内と推定。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "12-battery level high16k.mp3",
+      "original_capacity": 10825,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 106,
+      "key": "bluetooth-pairing-failed",
+      "label": "Bluetoothペアリング失敗",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、Bluetoothペアリング失敗時の案内と推定。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "16-BTpairingfailed16k.mp3",
+      "original_capacity": 12841,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 107,
+      "key": "bluetooth-mode",
+      "label": "Bluetoothモード",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、Bluetoothモード切替の案内と推定。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "17-Bluetooth mode3.mp3",
+      "original_capacity": 9457,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 108,
+      "key": "wireless-mode",
+      "label": "ワイヤレスモード",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、ワイヤレスモード切替の案内と推定。ドングル間の切替との対応は未確認です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "18-Wireless mode3.mp3",
+      "original_capacity": 9241,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 111,
+      "key": "twc-incoming-call",
+      "label": "着信の効果音（TWC）",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "Twc_Incoming_Call。着信用の候補。通常の着信案内との使い分けは未確認です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 48000,
+      "original_file": "Twc_Incoming_Call.mp3",
+      "original_capacity": 1713,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 117,
+      "key": "incoming-call",
+      "label": "着信の案内",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "元ファイル名から、着信用の案内と推定。効果音との使い分けは未確認です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "26-incoming call.mp3",
+      "original_capacity": 8172,
+      "touches_directory_sector": false
+    },
+    {
+      "id": 119,
+      "key": "mid-five",
+      "label": "中音5回",
+      "text": "付属音声なし。WAV／MP3を選んで変換できます。",
+      "purpose": "中程度の高さの通知音5回。操作との対応は未特定です。",
+      "mapping_verified": false,
+      "builtin_available": false,
+      "sample_rate": 16000,
+      "original_file": "27-quintuplemidtone16k.mp3",
+      "original_capacity": 6357,
+      "touches_directory_sector": false
+    }
+  ]
+}
